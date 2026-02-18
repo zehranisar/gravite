@@ -1,0 +1,49 @@
+.services {
+  background: #0e0e0e;
+  padding: 100px 60px;
+  color: white;
+}
+
+/* HEADER */
+.services-header {
+  max-width: 520px;
+  margin-bottom: 60px;
+}
+
+.services-header h2 {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.services-header p {
+  font-size: 16px;
+  color: #cfcfcf;
+  line-height: 1.6;
+}
+
+/* GRID */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+/* CARD */
+.service-card {
+  background: #111;
+  border: 1px solid #1f1f1f;
+  padding: 32px;
+  border-radius: 12px;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 15px;
+  color: #bdbdbd;
+  line-height: 1.6;
+}

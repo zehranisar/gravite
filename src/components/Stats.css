@@ -1,0 +1,17 @@
+.stats {
+  padding: 60px 80px;
+  display: flex;
+  justify-content: space-between;
+  background: white;
+}
+
+.stat h3 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.stat p {
+  color: #666;
+  font-size: 15px;
+}

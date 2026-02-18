@@ -1,0 +1,30 @@
+.dark-card {
+  background: #1c2148;
+  margin: 60px;
+  padding: 80px;
+  color: white;
+  border-radius: 20px;
+  position: relative;
+}
+
+.dark-card h2 {
+  font-size: 48px;
+}
+
+.dark-card span {
+  color: #4f7cff;
+}
+
+.tag {
+  background: #2a2f6b;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.dots {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  width: 200px;
+}
