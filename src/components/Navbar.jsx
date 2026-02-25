@@ -1,18 +1,27 @@
 import "./Navbar.css";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
     <nav className="navbar">
       <div className="nav-left">
-        <h1 className="logo">Gravité</h1>
+        <Link to="/" className="logo">
+          Gravité
+        </Link>
       </div>
 
       <ul className="nav-center">
-        <li>Solutions</li>
-        <li>Company</li>
-        <li>Case studies</li>
+        <li>
+          <Link to="/">Home</Link>
+        </li>
+        <li>
+          <Link to="/why-us">Why Us</Link>
+        </li>
+        <li>
+          <Link to="/about">About</Link>
+        </li>
+        <li>Case Studies</li>
         <li>Blog</li>
-        <li>Resources</li>
       </ul>
 
       <div className="nav-right">

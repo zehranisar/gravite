@@ -1,0 +1,86 @@
+.whyus-page {
+  background: #0b0f1a;
+  color: white;
+  padding-top: 120px;
+}
+
+/* HERO */
+.whyus-hero {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.whyus-hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ffffff, #4f9cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.whyus-hero p {
+  color: #a0a8c0;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* FEATURES */
+.whyus-features {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 80px 20px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #141b2d;
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 300px;
+  transition: 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(79,156,255,0.3);
+}
+
+.feature-card h3 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.feature-card p {
+  color: #9ba3c4;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* CTA */
+.whyus-cta {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.whyus-cta h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.whyus-cta button {
+  background: #4f9cff;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.whyus-cta button:hover {
+  background: #357be0;
+}
